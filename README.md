@@ -4,8 +4,8 @@ Projeto desenvolvido para a disciplina de **Desenvolvimento de Software para Web
 
 ## 🔗 Deploy
 
-- **Frontend (online):** `<COLOQUE_AQUI_O_LINK_DO_FRONTEND>`
-- **Backend (online):** `<COLOQUE_AQUI_O_LINK_DO_BACKEND>`
+- **Frontend (online):** `https://cadastro-autenticacao-react.vercel.app`
+- **Backend (online):** `https://cadastro-backend-w7br.onrender.com`
 
 > Substitua os links acima após realizar o deploy (veja a seção "Como fazer o deploy" abaixo).
 
